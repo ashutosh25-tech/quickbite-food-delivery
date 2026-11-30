@@ -40,3 +40,9 @@ Flexbox is used for navigation, alignment, search panel, and footer. CSS Grid is
 - This is a front-end-only student project built with HTML5 and CSS3.
 - Search controls and newsletter form are visual/demo elements; there is no backend or real order processing.
 - The project is intentionally kept simple and readable for a first-year student.
+
+
+## Website Screenshots
+
+### Landing Page
+![QuickBite Landing Page](images/landing-page.png)
